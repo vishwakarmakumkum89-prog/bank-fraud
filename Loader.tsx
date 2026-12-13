@@ -74,7 +74,7 @@ export function Loader({ dataProgress, dataReady, onDone }: LoaderProps) {
           className="h-px bg-electric transition-[width] duration-150 ease-out"
           style={{ width: `${display}%` }}
         />
-      </div>n    </div>
+      </div>   </div>
   );
 }
 
