@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { Navigation } from "./components/layout/Navigation";
 import { CustomCursor, Grain } from "./components/ui/CustomCursor";
-import { Loader } from "./components/ui/Loader";
+import  Loader  from "./components/ui/Loader";
 import { Hero } from "./components/hero/Hero";
 import { Scale } from "./components/story/Scale";
 import { Pour } from "./components/pour/Pour";
